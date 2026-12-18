@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "魏嘉伶 Zoe Wei｜影像製作人・導演｜晏采創作"
+    },
+    {
+      "path": "/en",
+      "title": "Wei Chia-Ling (Zoe Wei) — Local Producer & Fixer in Taiwan"
+    },
+    {
+      "path": "/production-services-taiwan",
+      "title": "Production Services in Taiwan | Local Producer & Fixer"
+    }
+  ]
+}
