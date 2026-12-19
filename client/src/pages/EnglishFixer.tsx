@@ -39,16 +39,16 @@ export default function EnglishFixer() {
 
       <main>
         {/* HERO */}
-        <section className="pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+        <section className="pt-5 pb-16 sm:pt-14 sm:pb-24 lg:pt-20 lg:pb-28">
           <div className="editorial-container">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-7 order-2 lg:order-1"
+                className="lg:col-span-8 order-2 lg:order-1"
               >
-                <div className="flex items-center gap-3 mb-6">
+                <div className="flex items-center gap-3 mb-4 sm:mb-6">
                   <span className="h-px w-8 bg-[#8C7A63]" aria-hidden="true" />
                   <span className="font-mono-meta text-[11px] tracking-[0.2em] uppercase text-[#8C7A63]">
                     LOCAL PRODUCER · FIXER · TAIWAN
@@ -65,7 +65,7 @@ export default function EnglishFixer() {
                   I am <strong className="font-medium text-foreground">Wei Chia-Ling (Zoe Wei)</strong>, a documentary producer, director and local fixer with <strong className="font-medium text-foreground">25+ years</strong> of factual production experience in Taiwan. Through my producer-led studio, Yancai Creation, I take your project personally and assemble the right local team—research, scouting, contributors, crew and field production, through one accountable point of contact.
                 </p>
 
-                <div className="mt-9 flex flex-wrap items-center gap-4">
+                <div className="mt-7 sm:mt-9 flex flex-wrap items-center gap-3.5 sm:gap-4">
                   <a
                     href="#en-contact"
                     className="inline-flex items-center gap-2.5 bg-foreground text-background px-6 py-3.5 text-sm tracking-[0.06em] hover:bg-foreground/86 transition-colors"
@@ -113,19 +113,21 @@ export default function EnglishFixer() {
                 initial={{ opacity: 0, scale: 0.985 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-5 order-1 lg:order-2"
+                className="lg:col-span-4 order-1 lg:order-2"
               >
-                <figure className="relative max-w-[430px] mx-auto lg:ml-auto lg:mr-0">
-                  <div className="aspect-[4/5] w-full overflow-hidden bg-[#D8D5CE] border border-foreground/10">
-                    <img
-                      src="/images/zoe-portrait.png"
-                      alt="Wei Chia-Ling (Zoe Wei) — Documentary Producer & Local Fixer in Taiwan"
-                      className="w-full h-full object-cover object-top"
-                    />
+                <figure className="relative w-[152px] sm:w-[210px] lg:w-full lg:max-w-[288px] mx-0 lg:ml-auto lg:mr-0">
+                  <div className="p-2 sm:p-2.5 bg-[#FAF8F4] border border-foreground/12 shadow-[0_14px_38px_rgba(20,20,19,0.06)]">
+                    <div className="aspect-[4/5] w-full overflow-hidden bg-[#D8D5CE]">
+                      <img
+                        src="/images/zoe-portrait.png"
+                        alt="Wei Chia-Ling (Zoe Wei) — Documentary Producer & Local Fixer in Taiwan"
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
                   </div>
-                  <figcaption className="mt-3.5 flex items-center justify-between font-mono-meta text-[10px] tracking-[0.18em] uppercase text-muted-foreground">
+                  <figcaption className="mt-2.5 flex items-center justify-between font-mono-meta text-[9px] sm:text-[10px] tracking-[0.15em] uppercase text-muted-foreground">
                     <span>WEI CHIA-LING (ZOE WEI)</span>
-                    <span>TAIWAN · PRODUCER / FIXER</span>
+                    <span className="hidden sm:inline">TAIWAN FIXER</span>
                   </figcaption>
                 </figure>
               </motion.div>
@@ -169,7 +171,7 @@ export default function EnglishFixer() {
               </p>
             </div>
             <div className="lg:col-span-5">
-              <div className="overflow-hidden border border-[#F5F3EE]/15">
+              <div className="max-w-[340px] lg:ml-auto overflow-hidden border border-[#F5F3EE]/15">
                 <img
                   src="/images/zoe-field.png"
                   alt="Producer Wei Chia-Ling working on location in Taiwan"

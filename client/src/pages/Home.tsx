@@ -43,17 +43,17 @@ export default function Home() {
 
       <main>
         {/* 01 / HERO — Asymmetric Editorial Spread */}
-        <section className="pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+        <section className="pt-5 pb-16 sm:pt-14 sm:pb-24 lg:pt-20 lg:pb-28">
           <div className="editorial-container">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
               {/* Left Copy Column */}
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-7 order-2 lg:order-1"
+                className="lg:col-span-8 order-2 lg:order-1"
               >
-                <div className="flex items-center gap-3 mb-6">
+                <div className="flex items-center gap-3 mb-4 sm:mb-6">
                   <span className="h-px w-8 bg-[#8C7A63]" aria-hidden="true" />
                   <span className="font-mono-meta text-[11px] tracking-[0.2em] uppercase text-[#8C7A63]">
                     PRODUCER · DIRECTOR · YANCAI CREATION
@@ -74,7 +74,7 @@ export default function Home() {
                   我是 <strong className="font-medium text-foreground">魏嘉伶（Zoe Wei）</strong>，影像製作人、導演，也是「晏采創作｜一人製作所」創辦人。自 1998 年踏入電視與紀實製作以來，長期深耕公共媒體系列、人物故事與跨國合製，以單一製作人領銜模式，為每一個題材組建最適合的團隊。
                 </p>
 
-                <div className="mt-9 flex flex-wrap items-center gap-4">
+                <div className="mt-7 sm:mt-9 flex flex-wrap items-center gap-3.5 sm:gap-4">
                   <a
                     href="#works"
                     className="inline-flex items-center gap-2.5 bg-foreground text-background px-6 py-3.5 text-sm tracking-[0.1em] hover:bg-foreground/86 transition-colors"
@@ -124,19 +124,21 @@ export default function Home() {
                 initial={{ opacity: 0, scale: 0.985 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-5 order-1 lg:order-2"
+                className="lg:col-span-4 order-1 lg:order-2"
               >
-                <figure className="relative max-w-[430px] mx-auto lg:ml-auto lg:mr-0">
-                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#D8D5CE] border border-foreground/10">
-                    <img
-                      src="/images/zoe-portrait.png"
-                      alt="魏嘉伶 Zoe Wei — 影像製作人與導演黑白肖像"
-                      className="w-full h-full object-cover object-top"
-                    />
+                <figure className="relative w-[152px] sm:w-[210px] lg:w-full lg:max-w-[288px] mx-0 lg:ml-auto lg:mr-0">
+                  <div className="p-2 sm:p-2.5 bg-[#FAF8F4] border border-foreground/12 shadow-[0_14px_38px_rgba(20,20,19,0.06)]">
+                    <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#D8D5CE]">
+                      <img
+                        src="/images/zoe-portrait.png"
+                        alt="魏嘉伶 Zoe Wei — 影像製作人與導演黑白肖像"
+                        className="w-full h-full object-cover object-top"
+                      />
+                    </div>
                   </div>
-                  <figcaption className="mt-3.5 flex items-center justify-between font-mono-meta text-[10px] tracking-[0.18em] uppercase text-muted-foreground">
+                  <figcaption className="mt-2.5 flex items-center justify-between font-mono-meta text-[9px] sm:text-[10px] tracking-[0.15em] uppercase text-muted-foreground">
                     <span>ZOE WEI / 魏嘉伶</span>
-                    <span>FOUNDER · YANCAI CREATION</span>
+                    <span className="hidden sm:inline">YANCAI CREATION</span>
                   </figcaption>
                 </figure>
               </motion.div>
@@ -365,13 +367,15 @@ export default function Home() {
                   </h2>
                 </div>
 
-                <figure className="overflow-hidden border border-foreground/12 bg-[#DDD8CE]">
-                  <img
-                    src="/images/zoe-field.png"
-                    alt="魏嘉伶在拍攝現場工作"
-                    className="w-full aspect-[4/3] object-cover object-top"
-                  />
-                  <figcaption className="px-4 py-2.5 bg-[#FAF8F4] font-mono-meta text-[10px] tracking-[0.16em] uppercase text-muted-foreground flex justify-between">
+                <figure className="max-w-[300px] sm:max-w-[340px] p-2 bg-[#FAF8F4] border border-foreground/12">
+                  <div className="overflow-hidden bg-[#DDD8CE]">
+                    <img
+                      src="/images/zoe-field.png"
+                      alt="魏嘉伶在拍攝現場工作"
+                      className="w-full aspect-[4/3] object-cover object-top"
+                    />
+                  </div>
+                  <figcaption className="pt-2.5 px-1 font-mono-meta text-[10px] tracking-[0.16em] uppercase text-muted-foreground flex justify-between">
                     <span>ON LOCATION · TAIWAN</span>
                     <span>SINCE 1998</span>
                   </figcaption>
