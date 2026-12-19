@@ -45,13 +45,13 @@ export default function Home() {
         {/* 01 / HERO — Asymmetric Editorial Spread */}
         <section className="pt-5 pb-16 sm:pt-14 sm:pb-24 lg:pt-20 lg:pb-28">
           <div className="editorial-container">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Copy Column */}
               <motion.div
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-8 order-2 lg:order-1"
+                className="lg:col-span-7 order-1"
               >
                 <div className="flex items-center gap-3 mb-4 sm:mb-6">
                   <span className="h-px w-8 bg-[#8C7A63]" aria-hidden="true" />
@@ -124,23 +124,43 @@ export default function Home() {
                 initial={{ opacity: 0, scale: 0.985 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-4 order-1 lg:order-2"
+                className="lg:col-span-5 order-2"
               >
-                <figure className="relative w-[152px] sm:w-[210px] lg:w-full lg:max-w-[288px] mx-0 lg:ml-auto lg:mr-0">
-                  <div className="p-2 sm:p-2.5 bg-[#FAF8F4] border border-foreground/12 shadow-[0_14px_38px_rgba(20,20,19,0.06)]">
-                    <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#D8D5CE]">
-                      <img
-                        src="/images/zoe-portrait.png"
-                        alt="魏嘉伶 Zoe Wei — 影像製作人與導演黑白肖像"
-                        className="w-full h-full object-cover object-top"
-                      />
+                <div className="relative max-w-[330px] sm:max-w-[360px] lg:ml-auto pb-8 pl-6 sm:pl-10">
+                  {/* Warm backdrop accent block */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute top-5 right-0 -left-0 w-[78%] h-[78%] ml-auto rounded-2xl bg-[#E4DDD0]"
+                  />
+
+                  {/* Borderless warmly-toned portrait */}
+                  <div className="relative ml-auto w-[215px] sm:w-[245px] lg:w-[265px] aspect-[4/5] rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(20,20,19,0.12)]">
+                    <img
+                      src="/images/zoe-portrait.png"
+                      alt="魏嘉伶 Zoe Wei — 影像製作人與導演"
+                      className="w-full h-full object-cover object-top editorial-portrait-warm"
+                    />
+                    <div
+                      aria-hidden="true"
+                      className="absolute inset-0 bg-gradient-to-t from-[#3B2F23]/18 via-transparent to-transparent pointer-events-none"
+                    />
+                  </div>
+
+                  {/* Overlapping vivid color field-work still */}
+                  <div className="absolute left-0 bottom-0 w-[148px] sm:w-[168px] rounded-xl overflow-hidden shadow-[0_16px_36px_rgba(20,20,19,0.18)] ring-4 ring-[#F5F3EE]">
+                    <img
+                      src="/images/zoe-field.png"
+                      alt="魏嘉伶在海邊外景現場持相機拍攝"
+                      className="w-full aspect-[4/3] object-cover object-center"
+                    />
+                    <div className="bg-[#141413]/85 text-[#F5F3EE] px-2.5 py-1.5 flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#D99B52] shrink-0" />
+                      <span className="font-mono-meta text-[9px] tracking-[0.14em] uppercase truncate">
+                        ON SET · TAIWAN
+                      </span>
                     </div>
                   </div>
-                  <figcaption className="mt-2.5 flex items-center justify-between font-mono-meta text-[9px] sm:text-[10px] tracking-[0.15em] uppercase text-muted-foreground">
-                    <span>ZOE WEI / 魏嘉伶</span>
-                    <span className="hidden sm:inline">YANCAI CREATION</span>
-                  </figcaption>
-                </figure>
+                </div>
               </motion.div>
             </div>
           </div>
@@ -367,19 +387,13 @@ export default function Home() {
                   </h2>
                 </div>
 
-                <figure className="max-w-[300px] sm:max-w-[340px] p-2 bg-[#FAF8F4] border border-foreground/12">
-                  <div className="overflow-hidden bg-[#DDD8CE]">
-                    <img
-                      src="/images/zoe-field.png"
-                      alt="魏嘉伶在拍攝現場工作"
-                      className="w-full aspect-[4/3] object-cover object-top"
-                    />
-                  </div>
-                  <figcaption className="pt-2.5 px-1 font-mono-meta text-[10px] tracking-[0.16em] uppercase text-muted-foreground flex justify-between">
-                    <span>ON LOCATION · TAIWAN</span>
-                    <span>SINCE 1998</span>
-                  </figcaption>
-                </figure>
+                <div className="max-w-[340px] rounded-2xl overflow-hidden shadow-[0_16px_38px_rgba(20,20,19,0.08)]">
+                  <img
+                    src="/images/zoe-field.png"
+                    alt="魏嘉伶在海邊外景拍攝現場"
+                    className="w-full aspect-[4/3] object-cover object-center"
+                  />
+                </div>
               </div>
 
               <div className="lg:col-span-7 space-y-6 lg:pt-10">
@@ -432,14 +446,14 @@ export default function Home() {
                   </h3>
                 </div>
                 <p className="font-mono-meta text-[11px] tracking-[0.12em] text-muted-foreground">
-                  HOVER TO REVEAL COLOUR · 精選 06 張現場紀錄
+                  SELECTED FIELD STILLS · 精選 06 張現場紀錄
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {FIELD_PHOTOS.map((photo) => (
                   <figure key={photo.id} className="group">
-                    <div className="aspect-[4/3] overflow-hidden bg-[#1A1A18] border border-foreground/10">
+                    <div className="aspect-[4/3] rounded-xl overflow-hidden bg-[#1A1A18]">
                       <img
                         src={photo.src}
                         alt={photo.caption}
