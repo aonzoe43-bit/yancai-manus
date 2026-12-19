@@ -113,9 +113,9 @@ export const FEATURED_WORKS: FeaturedWork[] = [
   },
   {
     id: "wawa",
-    title: "WAWA哇！",
-    titleEn: "WAWA!",
-    year: "2024",
+    title: "WAWA DADADA",
+    titleEn: "WAWA DADADA",
+    year: "2025–2026",
     client: "小公視 PTS Kids",
     clientEn: "PTS Kids",
     role: "節目製作人",
@@ -124,11 +124,11 @@ export const FEATURED_WORKS: FeaturedWork[] = [
     categoryLabel: "公共媒體・兒少內容",
     image: "/images/work-wawa.jpg",
     summary:
-      "為小公視打造的兒少紀實與生活探索節目，以平視、尊重孩子感知的視角，陪伴小觀眾認識世界。",
+      "為小公視打造的幼兒戶外紀實節目，陪伴孩子走進自然與多元生活現場，以平視、尊重孩子感知的視角記錄真實成長樣貌。",
     producerNote:
       "兒少節目其實最考驗製作人的耐心與誠實。不居高臨下、不強塞標準答案，我們花大量時間在前期田調與現場陪伴，讓孩子自然說出自己的觀察。",
     watchUrl:
-      "https://www.youtube.com/watch?list=PLN4VtJIIB-2RzHrGVEDgXmXFoDZxO4Xmk&v=lJPzDvdgmc8",
+      "https://www.youtube.com/playlist?list=PLR9-cXLksRCuFopTNEQiBxoYP3p_JJqu-",
     watchLabel: "前往 YouTube 觀看系列",
   },
   {
@@ -182,9 +182,9 @@ export const FILMOGRAPHY: FilmographyItem[] = [
   },
   {
     id: "f-wawa",
-    year: "2024",
-    title: "WAWA哇！",
-    titleEn: "WAWA!",
+    year: "2025–2026",
+    title: "WAWA DADADA",
+    titleEn: "WAWA DADADA",
     broadcaster: "小公視 PTS Kids",
     broadcasterEn: "PTS Kids",
     role: "節目製作人",
@@ -193,7 +193,7 @@ export const FILMOGRAPHY: FilmographyItem[] = [
     categoryLabel: "公共媒體",
     image: "/images/work-wawa.jpg",
     watchUrl:
-      "https://www.youtube.com/watch?list=PLN4VtJIIB-2RzHrGVEDgXmXFoDZxO4Xmk&v=lJPzDvdgmc8",
+      "https://www.youtube.com/playlist?list=PLR9-cXLksRCuFopTNEQiBxoYP3p_JJqu-",
   },
   {
     id: "f-haojing",
